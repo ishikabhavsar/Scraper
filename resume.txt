@@ -1,0 +1,16 @@
+Jane Doe
+Software Engineer
+Email: jane@example.com
+
+Summary:
+Motivated developer with experience in Python and web development. Looking for a new challenge.
+
+Experience:
+- Junior Developer at Tech Corp (2020-2022)
+  - Wrote Python scripts.
+  - Built web pages using HTML/CSS.
+- Intern at Startup Inc (2019)
+  - Learned coding.
+
+Skills:
+Python, HTML, CSS, JavaScript
